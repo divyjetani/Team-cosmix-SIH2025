@@ -1,16 +1,18 @@
 {
   "files": {
     "main.css": "/Team-cosmix-SIH2025/static/css/main.abd639a2.css",
-    "main.js": "/Team-cosmix-SIH2025/static/js/main.0ffb1c1e.js",
+    "main.js": "/Team-cosmix-SIH2025/static/js/main.38ec8262.js",
     "static/js/453.eaa91b25.chunk.js": "/Team-cosmix-SIH2025/static/js/453.eaa91b25.chunk.js",
     "static/media/bg-sky.jpg": "/Team-cosmix-SIH2025/static/media/bg-sky.545761d8d8625639928f.jpg",
+    "static/media/samrat-yantra.png": "/Team-cosmix-SIH2025/static/media/samrat-yantra.2efabd4ef6c4a78a42b9.png",
+    "static/media/rama-yantra.png": "/Team-cosmix-SIH2025/static/media/rama-yantra.1a1c5943b913aeb58c82.png",
     "index.html": "/Team-cosmix-SIH2025/index.html",
     "main.abd639a2.css.map": "/Team-cosmix-SIH2025/static/css/main.abd639a2.css.map",
-    "main.0ffb1c1e.js.map": "/Team-cosmix-SIH2025/static/js/main.0ffb1c1e.js.map",
+    "main.38ec8262.js.map": "/Team-cosmix-SIH2025/static/js/main.38ec8262.js.map",
     "453.eaa91b25.chunk.js.map": "/Team-cosmix-SIH2025/static/js/453.eaa91b25.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.abd639a2.css",
-    "static/js/main.0ffb1c1e.js"
+    "static/js/main.38ec8262.js"
   ]
 }
